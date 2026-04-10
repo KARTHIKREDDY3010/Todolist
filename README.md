@@ -65,12 +65,10 @@ spring.datasource.password=yourpassword
 spring.jpa.hibernate.ddl-auto=update
 spring.jpa.show-sql=true
 ▶️ Getting Started
-1️⃣ Clone the Repository
-git clone https://github.com/your-username/todo-app.git
-2️⃣ Create Database
-CREATE DATABASE tododb;
-3️⃣ Run Application
-mvn spring-boot:run
+ 1 Create Database
+  CREATE DATABASE tododb;
+2 Run Application
+   mvn spring-boot:run
 🧪 API Testing
 
 Use tools like:
